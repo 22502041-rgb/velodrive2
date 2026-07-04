@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VeloDrive — Meus pedidos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-grid">
+    <a class="logo" href="index.html">
+      VeloDrive
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="quem-somos.html">Quem somos</a></li>
+        <li><a href="busca.html">Buscar</a></li>
+        <li><a href="grade.html">Produtos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+        <li><a href="pedidos.html" aria-current="page">Pedidos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="orders-header">
+  <h1>Meus pedidos</h1>
+  <p class="orders-subtitle">3 veículos selecionados</p>
+</div>
+
+<form class="orders-list" action="#" method="post">
+
+  <div class="order-row">
+    <div class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Orange_Lamborghini_Aventador_SVJ.jpg" alt="Lamborghini Aventador SVJ"></div>
+    <div>
+      <h3>Lamborghini Aventador SVJ</h3>
+      <p class="desc">V12 6.5 aspirado, 770 cv, pacote aerodinâmico ativo ALA.</p>
+    </div>
+    <div class="order-actions">
+      <span class="unit-price">R$ 1.450.000,00</span>
+      <label for="qtd-1" class="qty-label">Qtd.</label>
+      <input type="number" id="qtd-1" name="quantidade_aventador" value="1" min="1" max="3">
+    </div>
+  </div>
+
+  <div class="order-row">
+    <div class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Porsche_992_Turbo_S_1X7A0411.jpg" alt="Porsche 911 Turbo S"></div>
+    <div>
+      <h3>Porsche 911 Turbo S</h3>
+      <p class="desc">Seis cilindros boxer 3.7 biturbo, 650 cv, tração integral e PDK de 8 marchas.</p>
+    </div>
+    <div class="order-actions">
+      <span class="unit-price">R$ 1.450.000,00</span>
+      <label for="qtd-2" class="qty-label">Qtd.</label>
+      <input type="number" id="qtd-2" name="quantidade_turbos" value="1" min="1" max="3">
+    </div>
+  </div>
+
+  <div class="order-row">
+    <div class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/2017_Honda_NSX_3.5_Rear.jpg" alt="Honda NSX"></div>
+    <div>
+      <h3>Honda NSX</h3>
+      <p class="desc">Híbrido esportivo japonês, V6 biturbo com três motores elétricos e tração integral.</p>
+    </div>
+    <div class="order-actions">
+      <span class="unit-price">R$ 950.000,00</span>
+      <label for="qtd-3" class="qty-label">Qtd.</label>
+      <input type="number" id="qtd-3" name="quantidade_nsx" value="1" min="1" max="3">
+    </div>
+  </div>
+
+  <div class="orders-summary">
+    <span class="summary-note">Frete e documentação calculados na finalização</span>
+    <div class="summary-actions">
+      <span class="total">Total: R$ 3.850.000,00</span>
+      <button class="btn" type="submit">Finalizar pedido</button>
+    </div>
+  </div>
+
+</form>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h3>VeloDrive</h3>
+      <p class="footer-tagline">Carros esportivos e de luxo, novos e seminovos, com curadoria e procedência garantida.</p>
+    </div>
+    <div>
+      <h3>Navegação</h3>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="quem-somos.html">Quem somos</a></li>
+        <li><a href="grade.html">Produtos</a></li>
+        <li><a href="pedidos.html">Pedidos</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Atendimento</h3>
+      <ul>
+        <li><a href="contato.html">Fale conosco</a></li>
+        <li><a href="cadastro.html">Criar conta</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Contato</h3>
+      <ul>
+        <li>contato@velodrive.com.br</li>
+        <li>(11) 4000-2025</li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 VeloDrive · Trabalho acadêmico — fotos sob licença Creative Commons (Wikimedia Commons).</p>
+</footer>
+
+</body>
+</html>

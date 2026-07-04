@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VeloDrive — Cadastro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-grid">
+    <a class="logo" href="index.html">
+      VeloDrive
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="quem-somos.html">Quem somos</a></li>
+        <li><a href="busca.html">Buscar</a></li>
+        <li><a href="grade.html">Produtos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="cadastro.html" aria-current="page">Cadastro</a></li>
+        <li><a href="pedidos.html">Pedidos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="form-page">
+  <div class="form-grid">
+    <form class="form-card" action="#" method="post">
+      <div>
+        <h1>Criar conta</h1>
+        <p class="subtitle">Cadastre-se para acompanhar pedidos e receber alertas de novas promoções.</p>
+      </div>
+
+      <div class="field">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+      </div>
+
+      <div class="field">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+      </div>
+
+      <div class="field">
+        <label for="telefone">Telefone</label>
+        <input type="tel" id="telefone" name="telefone" placeholder="(11) 90000-0000" required>
+      </div>
+
+      <div class="field">
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" name="senha" placeholder="Mínimo de 8 caracteres" minlength="8" required>
+      </div>
+
+      <button class="btn" type="submit">Continuar</button>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h3>VeloDrive</h3>
+      <p class="footer-tagline">Carros esportivos e de luxo, novos e seminovos, com curadoria e procedência garantida.</p>
+    </div>
+    <div>
+      <h3>Navegação</h3>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="quem-somos.html">Quem somos</a></li>
+        <li><a href="grade.html">Produtos</a></li>
+        <li><a href="pedidos.html">Pedidos</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Atendimento</h3>
+      <ul>
+        <li><a href="contato.html">Fale conosco</a></li>
+        <li><a href="cadastro.html">Criar conta</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Contato</h3>
+      <ul>
+        <li>contato@velodrive.com.br</li>
+        <li>(11) 4000-2025</li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 VeloDrive · Trabalho acadêmico — fotos sob licença Creative Commons (Wikimedia Commons).</p>
+</footer>
+
+</body>
+</html>

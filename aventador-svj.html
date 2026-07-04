@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VeloDrive — Lamborghini Aventador SVJ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-grid">
+    <a class="logo" href="index.html">
+      VeloDrive
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="quem-somos.html">Quem somos</a></li>
+        <li><a href="busca.html">Buscar</a></li>
+        <li><a href="grade.html" aria-current="page">Produtos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+        <li><a href="pedidos.html">Pedidos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="search-bar">
+  <form action="busca.html" method="get">
+    <input type="search" name="q" placeholder="Buscar por marca ou modelo...">
+    <button type="submit">Buscar</button>
+  </form>
+</div>
+
+<section class="product-detail">
+  <div class="photo">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Orange_Lamborghini_Aventador_SVJ.jpg" alt="Lamborghini Aventador SVJ">
+  </div>
+
+  <div class="product-info">
+    <span class="eyebrow">Promoção · em estoque</span>
+    <h1>Lamborghini Aventador SVJ</h1>
+    <div class="price-row">
+      <span class="price-old">R$ 1.850.000,00</span>
+      <span class="price-new">R$ 1.450.000,00</span>
+      <span class="discount-badge">−22%</span>
+    </div>
+
+    <p class="desc">A versão SVJ é a mais radical do Aventador: motor V12 aspirado e pacote aerodinâmico ativo ALA (Aerodinamica Lamborghini Attiva), que já rendeu recorde de volta em Nürburgring para carros de produção. Unidade com quilometragem baixa, revisada, sem sinistros e com manuais originais.</p>
+
+    <div class="specs-grid">
+      <div><span class="label">Motor</span><span class="value">V12 6.5L aspirado</span></div>
+      <div><span class="label">Potência</span><span class="value">770 cv</span></div>
+      <div><span class="label">0 a 100 km/h</span><span class="value">2,8 s</span></div>
+      <div><span class="label">Velocidade máxima</span><span class="value">350 km/h</span></div>
+      <div><span class="label">Tração</span><span class="value">Integral (AWD)</span></div>
+      <div><span class="label">Câmbio</span><span class="value">Automatizado 7 marchas</span></div>
+    </div>
+
+    <form class="action-row" action="pedidos.html" method="get">
+      <input type="number" name="quantidade" value="1" min="1" max="3" aria-label="Quantidade">
+      <button class="btn" type="submit">Adicionar ao pedido</button>
+      <a class="btn btn-ghost" href="grade.html">Voltar à grade</a>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h3>VeloDrive</h3>
+      <p class="footer-tagline">Carros esportivos e de luxo, novos e seminovos, com curadoria e procedência garantida.</p>
+    </div>
+    <div>
+      <h3>Navegação</h3>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="quem-somos.html">Quem somos</a></li>
+        <li><a href="grade.html">Produtos</a></li>
+        <li><a href="pedidos.html">Pedidos</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Atendimento</h3>
+      <ul>
+        <li><a href="contato.html">Fale conosco</a></li>
+        <li><a href="cadastro.html">Criar conta</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Contato</h3>
+      <ul>
+        <li>contato@velodrive.com.br</li>
+        <li>(11) 4000-2025</li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 VeloDrive · Trabalho acadêmico — fotos sob licença Creative Commons (Wikimedia Commons).</p>
+</footer>
+
+</body>
+</html>
